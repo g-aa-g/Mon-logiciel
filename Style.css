@@ -14,7 +14,7 @@ table{
     font-size: 120%;
     width: 100%;
     border: 1px dotted rgb(255, 0, 0);
-    background-color: rgb(252, 252, 252);
+    background-color: rgb(255, 245, 245);
 }
 h1{
     color: #cc0022;
@@ -25,7 +25,7 @@ h2{
 caption{
     color: rgb(38, 0, 255);
     border: 1px dotted rgb(255, 0, 0);
-    background-color: rgb(252, 252, 252);
+    background-color: rgb(255, 245, 245);
 }
 .titre1{
     font-size: 150%;
